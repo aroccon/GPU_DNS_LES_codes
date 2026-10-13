@@ -25,6 +25,7 @@ Last update: 18 June 2026.
 - FLOW36: https://github.com/MultiphaseFlowLab/FLOW36
 - Flutas: https://github.com/Multiphysics-Flow-Solvers/FluTAS
 - FLuidX3D:  https://github.com/ProjectPhysX/FluidX3D
+- GHOST: https://github.com/pmininni/GHOST
 - MHIT36: https://github.com/MultiphaseFlowLab/MHIT36
 - HORSES3D: https://github.com/horses-framework/horses3d
 - Neko: https://github.com/ExtremeFLOW/neko
@@ -67,6 +68,7 @@ Last update: 18 June 2026.
 - COREFL: https://github.com/Liangerty/COREFL-CPC
 - CUBENS: https://github.com/pcboldini/CUBENS
 - Flash-X: https://github.com/Flash-X
+- GHOST: https://github.com/pmininni/GHOST
 - HTR: https://github.com/stanfordhpccenter/HTR-solver
 - HyPAR: https://hypar.github.io
 - HORSES3D: https://github.com/horses-framework/horses3d
