@@ -60,6 +60,7 @@ Last update: 18 June 2026.
 - NaSt3DGPF: https://ins.uni-bonn.de/media/public/u/griebel/NaSt3DGPF/
 - Palabos: https://gitlab.com/unigespc/palabos
 - PARIS: http://www.ida.upmc.fr/~zaleski/paris/
+- PhasicFlow: https://github.com/PhasicFlow/phasicFlow
 - TLBfind: https://github.com/FrancescaPelusi/TLBfind
 - WaterLily.jl: https://github.com/WaterLily-jl/WaterLily.jl
 
